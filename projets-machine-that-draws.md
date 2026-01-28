@@ -1,8 +1,8 @@
 ---
-title: Projets
-subtitle: Liste de projets
+title: Projets Machines That Draws
+subtitle: Liste des projets
 layout: documentation-category
-type: promo-1
+type: projet-I2
 show_sidebar: false
 hero_height: is-small
 ---

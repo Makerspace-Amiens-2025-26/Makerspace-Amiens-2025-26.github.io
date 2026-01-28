@@ -1,5 +1,11 @@
 - name: Projets
   link: 
   dropdown: 
-    - name: Promo-1
-      link: /projets/
+    - name: I1 Medieval Challenge
+      link: /projets-medieval-challenge/
+    - name: I1 Robot Otto
+      link: /projets-otto/
+    - name: I2 Machine That Draws
+      link: /projets-machine-that-draws/
+    - name: I3 Puzzle Bot
+      link: /projets-puzzle-bot/
